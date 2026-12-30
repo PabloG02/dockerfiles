@@ -1,7 +1,7 @@
 [
     {
         "section_header": ["Phylogenetics"],
-        "categories": ["DIO:0000012", "DIO:0000026"],
+        "categories": ["DIO:0000540", "DIO:0000547", "DIO:0000545"],
         "also_relevant": ["R_project"],
         "articles": [
             {
@@ -13,7 +13,7 @@
     },
     {
         "section_header": ["Alignment"],
-        "categories": ["DIO:0000004"],
+        "categories": ["DIO:0000492"],
         "also_relevant": [],
         "articles": [
             {
@@ -25,7 +25,7 @@
     },
     {
         "section_header": ["Assembly"],
-        "categories": ["DIO:0000033"],
+        "categories": ["DIO:0000524", "DIO:0000525", "DIO:0003258"],
         "also_relevant": [],
         "articles": [
             {
@@ -37,7 +37,7 @@
     },
     {
         "section_header": ["Short reads Quality"],
-        "categories": ["DIO:0000036"],
+        "categories": ["DIO:0003219", "DIO:0003192"],
         "also_relevant": [],
         "articles": [
             {
@@ -49,7 +49,7 @@
     },
     {
         "section_header": ["Protein Docking"],
-        "categories": ["DIO:0000042"],
+        "categories": ["DIO:0003899"],
         "also_relevant": [],
         "articles": [
             {
@@ -71,7 +71,7 @@
     },
     {
         "section_header": ["Protein structure prediction"],
-        "categories": ["DIO:0000043", "DIO:0000044"],
+        "categories": ["DIO:0000476"],
         "also_relevant": [],
         "articles": [
             {
@@ -83,7 +83,7 @@
     },
     {
         "section_header": ["Short reads alignment"],
-        "categories": ["DIO:0000031"],
+        "categories": ["DIO:0003199", "DIO:0000523"],
         "also_relevant": [],
         "articles": [
             {
